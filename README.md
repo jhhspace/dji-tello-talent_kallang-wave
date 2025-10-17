@@ -1,6 +1,6 @@
 # 🛰️ Tello Swarm Controller
 
-This repository provides a Python-based control system for orchestrating multiple :contentReference[oaicite:0]{index=0} drones in a synchronized swarm.  
+This repository provides a Python-based control system for orchestrating multiple drones in a synchronized swarm.  
 It supports LED control, movement coordination, battery management, CCTV streaming, and an aerial **“wave” routine** for flight demonstrations.
 
 ---
